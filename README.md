@@ -122,7 +122,7 @@ All three backbone checkpoints have been verified with
 their corresponding GMTNet implementations.
 
 See [Pretrained Backbone Instructions](pretrain_weights/README.md)
-for additional information.
+for additional information and checkpoint integrity verification.
 
 The original pretrained weights remain subject to their
 respective licensing and redistribution terms.
