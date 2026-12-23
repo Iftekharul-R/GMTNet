@@ -181,8 +181,6 @@ To train GMTNet with an alternative backbone, use the corresponding configuratio
 
 Dataset-specific batch sizes, augmentation policies, learning rates, optimization schedules, and native GSD values are defined within the configuration files.
 
-The public configurations use maximum validation mF1 for checkpoint selection. Use a separate experiment name and output directory when conducting additional training runs to avoid mixing checkpoints.
-
 ## Evaluation
 
 Download the required trained model and pretrained backbone before evaluation.
