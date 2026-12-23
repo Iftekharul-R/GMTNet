@@ -19,13 +19,13 @@ GMTNet supports ResNet-18, RepViT-M2.3, and Swin-S as hierarchical backbone arch
 ## Motivation
 
 <p align="center">
-  <img src="Figures/Motivation.png" width="95%">
+  <img src="Figures/motivation.png" width="95%">
 </p>
 
 ## Network Architecture
 
 <p align="center">
-  <img src="Figures/Architecture.png" width="100%">
+  <img src="Figures/architecture.png" width="100%">
 </p>
 
 ## Quantitative Results
