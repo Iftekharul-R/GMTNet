@@ -120,15 +120,17 @@ See [Pretrained Backbone Instructions](pretrain_weights/README.md) for additiona
 
 ## Model Zoo
 
-Trained GMTNet checkpoints are provided separately from the source code.
+The trained GMTNet checkpoints for LoveDA, ISPRS Potsdam,
+and ISPRS Vaihingen are available through Google Drive.
 
-| Model | LoveDA | Potsdam | Vaihingen |
-|:---|:---:|:---:|:---:|
-| GMTNet-R18 | To be added | To be added | To be added |
-| GMTNet-RepViT-M2.3 | To be added | To be added | To be added |
-| GMTNet-Swin-S | To be added | To be added | To be added |
+| Model | Backbone | LoveDA | Potsdam | Vaihingen |
+|:---|:---|:---:|:---:|:---:|
+| GMTNet-R18 | ResNet-18 | [Google Drive](https://drive.google.com/drive/folders/1M2_34sMx8fRvtfP-uj1lcxuH28aBQBmL?usp=sharing) | [Google Drive](https://drive.google.com/drive/folders/1pMG2-3rOUea3IzbW6opP6NmNDXibezvT?usp=sharing) | [Google Drive](https://drive.google.com/drive/folders/1gyQZepE4qUOn0QGDaE9q8MLSRYrheCWF?usp=sharing) |
+| GMTNet-RepViT | RepViT-M2.3 | [Google Drive](https://drive.google.com/drive/folders/1irw90Igne_t_izqzpFGHpPq6EQNXV0bR?usp=sharing) | [Google Drive](https://drive.google.com/drive/folders/1uylFg4aiv2xNRV5jTHHNUuPVAWyl8Jd1?usp=sharing) | [Google Drive](https://drive.google.com/drive/folders/1P2lvg4wjhaLh3dvBsPOR1ggYog634xr7?usp=sharing) |
+| GMTNet-Swin | Swin-S | [Google Drive](https://drive.google.com/drive/folders/1-k9qehmr7uGBqm_8H5oVV6_ezSK57_aV?usp=sharing) | [Google Drive](https://drive.google.com/drive/folders/1puaqKdUhQayge1NPgnJLJJ0VlqOfPUqX?usp=sharing) | [Google Drive](https://drive.google.com/drive/folders/1mmJCdsjgVdQGmwRCd22lASFvEgYuaj5n?usp=sharing) |
 
-One trained checkpoint is provided for each dataset and backbone combination.
+One trained checkpoint is provided for each dataset and
+backbone combination.
 
 See [Trained Model Instructions](model_weights/README.md) for the required directory structure.
 
