@@ -40,12 +40,6 @@ The following table summarizes the mean mIoU (%) reported in the manuscript.
 
 The reported values are averages across independent training runs. The downloadable checkpoints correspond to individual trained models and may therefore produce slightly different results.
 
-## Qualitative Results
-
-<p align="center">
-  <img src="Figures/Qualitative_Results.png" width="100%">
-</p>
-
 ## Installation
 
 The reference implementation was developed and tested with:
