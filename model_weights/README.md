@@ -36,8 +36,6 @@ The filenames have been generalized for release without modifying the original c
 
 The released files have passed strict model-state loading and synthetic forward inference verification.
 
-The historical RepViT checkpoints for Potsdam and Vaihingen contain validation-mIoU checkpoint-selection metadata. The public training configurations standardize checkpoint selection to validation mF1.
-
 Individual checkpoint results should not be interpreted as multi-run averages. Refer to the manuscript for aggregate experimental results.
 
 To verify all nine downloaded checkpoints:
