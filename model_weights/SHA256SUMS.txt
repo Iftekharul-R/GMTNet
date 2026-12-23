@@ -1,0 +1,9 @@
+c181187688a94299d7ffa2e1c9802ddb421e86e2fa805784f90a6c918ada9839  LoveDA/gmtnet-r18-loveda-512-e105/gmtnet-r18-loveda-512-e105.ckpt
+1226050f179f46a6df563a73e406a579835b7e3dd4707fc4c6f0fd7db20d14eb  LoveDA/gmtnet-repvit-m2-3-loveda-512-e105/gmtnet-repvit-m2-3-loveda-512-e105.ckpt
+d2c8f9fef697122acf381c077bb4e6afc41432a90d80ee53c0de9c460a56676e  LoveDA/gmtnet-swin-small-loveda-512-e105/gmtnet-swin-small-loveda-512-e105.ckpt
+06b6f6d528e43ce50fb60d968864fa5ddade834adfef71a2f6b99a1588236746  potsdam/gmtnet-r18-potsdam-512-e105/gmtnet-r18-potsdam-512-e105.ckpt
+314b75637d0fca0b51765a35e24bee8a022e512e1460b51dc2c80fa4bd945eb5  potsdam/gmtnet-repvit-m2-3-potsdam-512-e105/gmtnet-repvit-m2-3-potsdam-512-e105.ckpt
+1f6d8bb96c961ea0b9506afb07fa341d9e893530de935fa89c3c30e08a3e818e  potsdam/gmtnet-swin-small-potsdam-512-e105/gmtnet-swin-small-potsdam-512-e105.ckpt
+9aca5f6cad4c95a0be33ef5e15573c2088d37ed3c38ff20b5ed4b786bd885db0  vaihingen/gmtnet-r18-vaihingen-512-crop-ms-e105/gmtnet-r18-vaihingen-512-crop-ms-e105.ckpt
+d2be2be7e7416954d32dd2a236c87c7c0949b793e568ece1ffb8fdd6f6632f30  vaihingen/gmtnet-repvit-m2-3-vaihingen-512-crop-ms-e105/gmtnet-repvit-m2-3-vaihingen-512-crop-ms-e105.ckpt
+07bfca120b3603cfebae0c4b2b5fee9cc18d67391612d9d14d6b73c29d4c5c83  vaihingen/gmtnet-swin-small-vaihingen-512-crop-ms-e105/gmtnet-swin-small-vaihingen-512-crop-ms-e105.ckpt
