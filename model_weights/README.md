@@ -37,3 +37,10 @@ The filenames have been generalized for release without modifying the original c
 The released files have passed strict model-state loading and synthetic forward inference verification.
 
 Individual checkpoint results should not be interpreted as multi-run averages. Refer to the manuscript for aggregate experimental results.
+
+To verify all nine downloaded checkpoints:
+
+    cd model_weights
+    sha256sum -c SHA256SUMS.txt
+
+Only load PyTorch checkpoint files obtained from trusted sources.
