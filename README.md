@@ -99,15 +99,17 @@ The dataset loaders update the supplied GSD according to the sampled geometric r
 
 ## Pretrained Backbones
 
-Download the corresponding pretrained backbone checkpoint before training or evaluating GMTNet.
+Download the corresponding pretrained backbone checkpoint
+before training or evaluating GMTNet.
 
-| Backbone | Checkpoint | Download |
+| Backbone | Pretrained Checkpoint | Download |
 |:---|:---|:---:|
-| ResNet-18 | resnet18.fb_swsl_ig1b_ft_in1k.pth | To be added |
-| RepViT-M2.3 | repvit_m2_3_450e_timm_converted.pth | To be added |
-| Swin-S | stseg_small.pth | To be added |
+| ResNet-18 | `resnet18.fb_swsl_ig1b_ft_in1k.pth` | [Google Drive](https://drive.google.com/file/d/1exGeHMWiQlcS92E1tn-PojYXx4By9CrL/view?usp=sharing) |
+| RepViT-M2.3 | `repvit_m2_3_450e_timm_converted.pth` | [Google Drive](https://drive.google.com/file/d/1TRsjoSgRBk6SXEMT6obaidIE1f-Va7pm/view?usp=sharing) |
+| Swin-S | `stseg_small.pth` | [Google Drive](https://drive.google.com/file/d/11CUHVlvwNbpiINL9OTiIFMNKpGKg3dt_/view?usp=sharing) |
 
-Place the downloaded files in:
+Place the downloaded checkpoint files in the following
+directory without changing their filenames:
 
 ```text
 pretrain_weights/
@@ -116,7 +118,20 @@ pretrain_weights/
 └── stseg_small.pth
 ```
 
-See [Pretrained Backbone Instructions](pretrain_weights/README.md) for additional information.
+- **ResNet-18:** Semi-weakly supervised pretrained checkpoint.
+- **RepViT-M2.3:** Converted 450-epoch pretrained checkpoint
+  compatible with the reference timm implementation.
+- **Swin-S:** DC-Swin backbone initialization used in our
+  experiments.
+
+All three backbone checkpoints have been verified with
+their corresponding GMTNet implementations.
+
+See [Pretrained Backbone Instructions](pretrain_weights/README.md)
+for additional information and checkpoint integrity verification.
+
+The original pretrained weights remain subject to their
+respective licensing and redistribution terms.
 
 ## Model Zoo
 
